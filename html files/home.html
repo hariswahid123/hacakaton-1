@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css files/home.css">
+    <title>AI</title>
+</head>
+<body>
+
+  <!-- header -->
+
+  <header>
+
+    <div id="logo">
+      <h1>AI</h1>
+    </div>
+  
+    <button id="sign-out" onClick="signOut()">Sign Out</button>
+
+    </header>
+
+    <!-- chat -->
+
+   <section class="chat">
+  <h3 class="heading">Enter your start up plan</h3>
+
+  <div class="chat-child" id="chat-child"></div>
+
+  <div class="chat-input-icon">
+    <input type="text" id="text" placeholder="Type your message..." />
+    <i class="fa-solid fa-microphone fa"></i>
+    <i class="fa-solid fa-paper-plane fa" onClick="sendPlan()"></i>
+  </div>
+</section>
+
+
+
+
+
+<script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-auth-compat.js"></script>
+
+    <script>
+      const firebaseConfig = {
+        apiKey: "AIzaSyAgqFwwyEOS0W32ElHHsQLD65Tl6tH-PtM",
+        authDomain: "hacaton-1.firebaseapp.com",
+        projectId: "hacaton-1",
+        storageBucket: "hacaton-1.firebasestorage.app",
+        messagingSenderId: "155660324259",
+        appId: "1:155660324259:web:deeead8c3c00b01c3a1e16",
+        measurementId: "G-9ZCRT5FKKT",
+      };
+
+      // Initialize Firebase
+      firebase.initializeApp(firebaseConfig);
+    </script>  
+    <script src="../javascript files/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
